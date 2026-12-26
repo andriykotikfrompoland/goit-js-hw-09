@@ -40,3 +40,66 @@ body {
   outline: 2px solid #536dfe;
   outline-offset: 3px;
 }
+
+.feedback-form {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(260px, calc(100% - 32px));
+  margin: 58px 30px;
+  padding: 15px;
+  border-radius: 5px;
+  background: #fafafa;
+  color: #34394a;
+  font:
+    11px/1.5 Arial,
+    sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px 9px;
+  border: 1px solid #aaaaaa;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  transition: border-color 150ms ease;
+}
+
+.feedback-form input {
+  height: 26px;
+}
+
+.feedback-form textarea {
+  min-height: 52px;
+  resize: vertical;
+}
+
+.feedback-form input:hover,
+.feedback-form textarea:hover {
+  border-color: #555555;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  border-color: #777777;
+  outline: 1px solid #777777;
+  outline-offset: 1px;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  padding: 6px 10px;
+  border: 0;
+}
